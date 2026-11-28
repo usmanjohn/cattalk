@@ -28,5 +28,7 @@ use only — never published to stores, nothing paid.
 `PRE_ROLL`, `END_SILENCE` (pause that ends a sentence), `MAX_LEN`, `MIN_VOICED`, threshold
 `max(0.015, floor*3.5)`. Each character's `rate` = how squeaky.
 
+Live: https://usmanjohn.github.io/cattalk/ (GitHub Pages, public repo, deploys on push to main).
+
 Registered in the HQ: `~/Projects/quarter/PROJECTS.md` — update status/next step there.
 Tone: casual, friendly ("bro").
