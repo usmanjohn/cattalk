@@ -263,6 +263,8 @@ function setState(s) {
 async function wake() {
   try { document.documentElement.requestFullscreen?.().catch(() => {}); } catch (_) {}
   try {
+    // iPhone: allow mic + loud speaker playback together (iOS 17+), even in silent mode
+    try { if (navigator.audioSession) navigator.audioSession.type = 'play-and-record'; } catch (_) {}
     ctx = new (window.AudioContext || window.webkitAudioContext)();
     await ctx.resume();
     const stream = await navigator.mediaDevices.getUserMedia({
